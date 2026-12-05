@@ -6,7 +6,7 @@ SQL analysis of 1,095 IPL matches and 260,920 ball-by-ball deliveries, with an i
 
 
 
-\*\*Live dashboard:\*\*\ [https://public.tableau.com:9443/views/IPLCricketAnalysis2008-2024/IPLDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link]
+\*\*Live dashboard:\*\*\ [View on Tableau Public] (https://public.tableau.com/views/IPLCricketAnalysis2008-2024/IPLDashboard)
 
 
 
@@ -24,7 +24,7 @@ SQL (SQLite, DB Browser for SQLite) | Tableau Public | Excel (CSV checks)
 
 \## Dataset
 
-IPL Complete Dataset (2008-2024) from Kaggle: \[(https://www.kaggle.com/datasets/patrickb1912/ipl-complete-dataset-20082020)]
+IPL Complete Dataset (2008-2024) from Kaggle: \ (https://www.kaggle.com/datasets/patrickb1912/ipl-complete-dataset-20082020)
 
 \- matches.csv: one row per match
 
