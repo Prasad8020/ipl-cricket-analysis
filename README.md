@@ -10,7 +10,7 @@ SQL analysis of 1,095 IPL matches and 260,920 ball-by-ball deliveries, with an i
 
 
 
-!
+![IPL dashboard](dashboard.png)
 
 
 
