@@ -6,7 +6,7 @@ SQL analysis of 1,095 IPL matches and 260,920 ball-by-ball deliveries, with an i
 
 
 
-\*\*Live dashboard:\*\* \[[Link](https://public.tableau.com:9443/views/IPLCricketAnalysis2008-2024/IPLDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)]
+\*\*Live dashboard:\*\*\ [https://public.tableau.com:9443/views/IPLCricketAnalysis2008-2024/IPLDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link]
 
 
 
