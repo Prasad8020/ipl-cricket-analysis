@@ -24,7 +24,7 @@ SQL (SQLite, DB Browser for SQLite) | Tableau Public | Excel (CSV checks)
 
 \## Dataset
 
-IPL Complete Dataset (2008-2024) from Kaggle: \[paste the Kaggle dataset link]
+IPL Complete Dataset (2008-2024) from Kaggle: \[(https://www.kaggle.com/datasets/patrickb1912/ipl-complete-dataset-20082020)]
 
 \- matches.csv: one row per match
 
